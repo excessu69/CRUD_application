@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f3f3;
+  color: #222222;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 28px 40px;
+}
+
+.notes-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.notes-title {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 400;
+}
+
+.refresh-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 2px solid #7d7d7d;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #26c943;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.refresh-button:hover {
+  background: #f1f1f1;
+}
+
+.status-message,
+.error-message {
+  margin: 0 0 16px;
+  font-size: 16px;
+}
+
+.error-message {
+  color: #d32f2f;
+}
+
+.notes-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 60px;
+  margin-bottom: 48px;
+  min-height: 180px;
+}
+
+.note-card {
+  position: relative;
+  width: 305px;
+  min-height: 190px;
+  padding: 36px 40px;
+  border: 1px solid #555555;
+  background: transparent;
+}
+
+.delete-button {
+  position: absolute;
+  top: -22px;
+  right: -22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 2px solid #7d7d7d;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #ff4a4a;
+  font-size: 38px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #f1f1f1;
+}
+
+.note-content {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.new-note-section {
+  max-width: 430px;
+}
+
+.new-note-title {
+  margin: 0 0 14px 16px;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.note-form {
+  position: relative;
+}
+
+.note-textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 18px 20px;
+  border: 1px solid #555555;
+  resize: none;
+  background: transparent;
+}
+
+.submit-button {
+  position: absolute;
+  right: -18px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 2px solid #7d7d7d;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #111111;
+  font-size: 34px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: #f1f1f1;
+}
